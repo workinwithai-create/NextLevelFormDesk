@@ -1,0 +1,16 @@
+* { box-sizing: border-box; }
+body { margin: 0; background: #0a0a12; color: #e0e0ff; font-family: system-ui, sans-serif; }
+.container { max-width: 900px; margin: 2rem auto; padding: 1.5rem; }
+h1 { color: #ff6b35; margin: 0 0 0.5rem; }
+.subtitle { color: #a0a0c0; margin-bottom: 1.5rem; }
+#progress, #status, #currentChord, .midi-status { margin: 0.5rem 0; font-size: 0.95rem; }
+.playhead-wrap { height: 8px; background: #222; border-radius: 4px; margin: 0.5rem 0; overflow: hidden; }
+#playhead { height: 100%; background: #ff6b35; width: 0%; transition: width 0.05s linear; }
+.bars-visual { display: flex; gap: 2px; height: 40px; margin: 1rem 0; }
+.bars-visual div { flex: 1; background: #1a1a2a; border-radius: 2px; }
+.controls, .part-controls { display: flex; flex-wrap: wrap; gap: 1rem; margin: 1rem 0; align-items: center; }
+label { display: flex; align-items: center; gap: 0.4rem; }
+input, select, button { background: #1a1a2a; color: #e0e0ff; border: 1px solid #333; padding: 0.4rem 0.6rem; border-radius: 4px; }
+button { cursor: pointer; background: #ff6b35; color: #000; font-weight: bold; border: none; }
+button:hover { background: #ff8555; }
+.note { font-size: 0.85rem; color: #888; margin-top: 1.5rem; }
